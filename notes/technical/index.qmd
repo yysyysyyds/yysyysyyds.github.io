@@ -4,16 +4,6 @@ title: "Technical Notes / 技术笔记"
 
 # Technical Notes / 技术笔记
 
-Technical derivations, proof reconstructions, and reusable estimates. Each note should cite its source and distinguish exposition, independent reconstruction, and original contribution.
+## Stochastic Moment Estimates / 随机过程矩估计
 
-技术性推导、证明重构与可复用估计。每篇笔记应注明来源，并区分讲解、独立重构与原创贡献。
-
-## Stochastic moment estimates / 随机过程矩估计
-
-**Status / 状态：** Draft for verification / 待核验草稿
-
-A planned note documenting an independent reconstruction of a stochastic moment estimate using Hölder and Burkholder–Davis–Gundy inequalities. The derivation will be published only after the stopping-time formulation, integrability assumptions, constants, and source attribution have been checked in full.
-
-拟整理一项利用 Hölder 不等式与 Burkholder–Davis–Gundy 不等式完成的随机矩估计独立推导。只有在完整核验停时处理、可积性条件、常数以及文献出处后，才会公开具体证明。
-
-**Attribution / 归属说明：** This is intended as a reconstruction of a technical argument from existing literature, not a claim that the underlying estimate is a new theorem. / 该笔记拟作为已有文献中技术论证的独立重构，不将已有估计宣称为原创定理。
+*Draft / 草稿*
