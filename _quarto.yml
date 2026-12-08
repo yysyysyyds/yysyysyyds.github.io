@@ -1,0 +1,67 @@
+project:
+  type: website
+  output-dir: docs
+  resources:
+    - ode.pdf
+    - .nojekyll
+
+website:
+  title: "Mathematics Research Portfolio"
+  description: "A bilingual academic portfolio in mathematics, stochastic control, and dynamical systems."
+  site-url: "https://yysyysyyds.github.io/"
+  repo-url: "https://github.com/yysyysyyds/yysyysyyds.github.io"
+  search: true
+  back-to-top-navigation: true
+  open-graph: true
+  navbar:
+    background: white
+    foreground: dark
+    title: "Mathematics Research Portfolio"
+    left:
+      - text: "Home"
+        href: index.qmd
+      - text: "中文"
+        href: zh/index.qmd
+      - text: "English"
+        href: en/index.qmd
+      - text: "Research / 研究"
+        href: research/index.qmd
+      - text: "Notes / 笔记"
+        menu:
+          - text: "Notes overview / 笔记总览"
+            href: notes/index.qmd
+          - text: "Technical notes / 技术笔记"
+            href: notes/technical/index.qmd
+          - text: "Mathematical notes / 数学专题笔记"
+            href: notes/mathematical/index.qmd
+      - text: "Working Papers / 工作论文"
+        href: working-papers/index.qmd
+      - text: "Publications / 发表成果"
+        href: publications/index.qmd
+      - text: "CV / 简历"
+        menu:
+          - text: "中文简历"
+            href: zh/cv.qmd
+          - text: "English CV"
+            href: en/cv.qmd
+    right:
+      - icon: github
+        href: "https://github.com/yysyysyyds"
+        aria-label: GitHub
+  page-footer:
+    left: "Mathematics Research Portfolio"
+    right: "Built with Quarto"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    toc-location: right
+    number-sections: false
+    code-copy: true
+    html-math-method: mathjax
+    smooth-scroll: true
+    link-external-newwindow: true
+
+lang: en
