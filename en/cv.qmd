@@ -5,34 +5,14 @@ lang: en
 
 # Curriculum Vitae
 
-> Starter template. Verify all information and include only details intended for public release.
-
 ## Education
 
-- **[Degree / Programme]** — [Institution], [Dates]
+## Research Interests
 
-## Research interests
+## Research Experience
 
-- Stochastic analysis and stochastic control
-- Dynamical systems and stability theory
-- Infinite-dimensional systems and operator semigroups
-- Mathematical theory of AI
+## Publications
 
-## Research experience
-
-- [Project, personal contribution, supervision, and dates]
-
-## Scholarly work
-
-- **Publications:** list only formally published or officially accepted papers.
-- **Preprints / Working papers:** label their status explicitly.
-- **Technical reports and notes:** describe their non-peer-reviewed status accurately.
-
-## Academic activities and skills
-
-- [Talks, conferences, and other activities]
-- [Mathematical and computational tools]
+## Academic Activities
 
 ## Contact
-
-[Professional email] · [GitHub] · [Other academic profiles]
