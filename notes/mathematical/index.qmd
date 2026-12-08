@@ -1,0 +1,17 @@
+---
+title: "Mathematical Notes / 数学专题笔记"
+---
+
+# Mathematical Notes / 数学专题笔记
+
+Organized study notes on mathematical foundations and methods. These pages are expository learning resources unless an original contribution is explicitly identified and justified.
+
+数学基础与方法的专题整理。本栏目主要用于学习记录；除非明确说明并有充分依据，否则不将其表述为原创研究。
+
+## Topics / 专题
+
+- Functional analysis and operator theory / 泛函分析与算子理论
+- Probability and stochastic analysis / 概率论与随机分析
+- Dynamical systems and stability / 动力系统与稳定性
+- Optimal control / 最优控制
+- Stochastic differential equations / 随机微分方程
