@@ -1,0 +1,12 @@
+---
+title: "Notes / 笔记"
+---
+
+# Notes / 笔记
+
+This section collects mathematical study notes, technical derivations, and proof reconstructions. Every item should be labelled according to its actual status and contribution.
+
+本栏目用于整理数学学习笔记、技术性推导与证明重构。每项内容均应根据实际性质和贡献准确标注。
+
+- [Technical Notes / 技术笔记](technical/index.qmd)：proof techniques, estimates, and derivations / 证明技巧、估计方法与数学推导。
+- [Mathematical Notes / 数学专题笔记](mathematical/index.qmd)：organized expository notes / 系统性的专题整理。
