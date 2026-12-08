@@ -1,0 +1,38 @@
+:root {
+  --academic-ink: #202a35;
+  --academic-muted: #66717e;
+  --academic-rule: #e4e8ec;
+  --academic-blue: #315a7d;
+  --academic-paper: #ffffff;
+}
+html { scroll-behavior: smooth; }
+body {
+  color: var(--academic-ink);
+  background: var(--academic-paper);
+  font-family: Georgia, "Times New Roman", "Noto Serif SC", "Songti SC", serif;
+  line-height: 1.75;
+  font-size: 1.02rem;
+}
+.navbar {
+  border-bottom: 1px solid var(--academic-rule);
+  box-shadow: none;
+}
+.navbar-brand, h1, h2, h3, h4 {
+  font-family: Georgia, "Times New Roman", "Noto Serif SC", "Songti SC", serif;
+  letter-spacing: -0.018em;
+  color: var(--academic-ink);
+}
+h1 { font-weight: 600; margin-bottom: 1.2rem; }
+h2 { margin-top: 2.2rem; padding-bottom: .35rem; border-bottom: 1px solid var(--academic-rule); }
+a { color: var(--academic-blue); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:hover { color: #1e405d; }
+.hero {
+  padding: 3.2rem 0 2.6rem;
+  margin-bottom: 2.4rem;
+  border-bottom: 1px solid var(--academic-rule);
+}
+.hero h1 { font-size: clamp(2.35rem, 5vw, 3.65rem); line-height: 1.12; }
+.hero p { max-width: 54rem; color: var(--academic-muted); }
+blockquote { border-left-color: var(--academic-blue); }
+#quarto-content { max-width: 1160px; }
+.page-footer { border-top: 1px solid var(--academic-rule); color: var(--academic-muted); }
