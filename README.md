@@ -1,38 +1,41 @@
-# Bilingual Mathematics Academic Portfolio
+# Mathematics Research Portfolio
 
-A bilingual Quarto academic website for https://yysyysyyds.github.io/.
-
-## Personalize before publishing
-
-Replace placeholders such as `[Your Name]`, `[你的姓名]`, `[专业邮箱]`, and CV fields with information you have verified and intend to make public. Do not publish confidential drafts or collaborators' unpublished work without permission.
-
-The starter deliberately does not claim any publication or accepted paper. The stochastic moment-estimate note is marked as a draft pending mathematical verification.
+Bilingual Quarto academic website: https://yysyysyyds.github.io/
 
 ## Local preview
 
 Install Quarto: https://quarto.org/docs/get-started/
 
-Then run:
+From the repository directory, run:
 
 ```bash
+quarto check
 quarto preview
+```
+
+To render the complete site:
+
+```bash
 quarto render
 ```
 
 The rendered website is written to `docs/`.
 
-## GitHub Pages
+## GitHub Pages deployment
 
-This repository is the user-site repository `yysyysyyds.github.io`. In GitHub, open **Settings → Pages** and choose **GitHub Actions** as the deployment source. The workflow in `.github/workflows/publish.yml` renders the Quarto site and deploys it on pushes to `main`.
+This repository is the user-site repository `yysyysyyds.github.io`. The workflow at `.github/workflows/publish.yml` renders the Quarto website and deploys the `docs/` artifact whenever changes are pushed to `main`.
+
+In GitHub, open **Settings → Pages** and set **Build and deployment → Source** to **GitHub Actions**. The first deployment will run after the workflow is committed and Pages is configured.
 
 Website: https://yysyysyyds.github.io/
 
-## Content labels
+## Content and attribution policy
 
-- **Publications:** formally published or accepted work only.
-- **Preprints:** public manuscripts not yet peer reviewed; label clearly.
-- **Working Papers:** complete manuscripts; state their status accurately.
+- **Publications:** formally published or officially accepted work only.
+- **Preprints / Working Papers:** complete manuscripts with status clearly labelled.
 - **Technical Notes:** proof reconstructions, derivations, and technical reports; cite sources and distinguish exposition from original contributions.
 - **Mathematical Notes:** learning notes and expository material.
 
-Do not upload confidential drafts, collaborators' unpublished work, or material that your supervisor has not cleared for public release.
+Do not publish confidential drafts, collaborators' unpublished work, or material that has not been cleared for public release. Personal details in the CV are placeholders and must be verified before publishing.
+
+The existing `ode.pdf` file has been preserved and linked from the homepages.
