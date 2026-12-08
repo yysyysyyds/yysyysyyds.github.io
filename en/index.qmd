@@ -1,0 +1,34 @@
+---
+title: "English Homepage"
+lang: en
+---
+
+# Mathematics Research Portfolio
+
+**Mathematics · Stochastic Control · Dynamical Systems**
+
+Welcome to my academic website. This portfolio documents my research interests, mathematical projects, technical notes, and scholarly work.
+
+## Research interests
+
+- Stochastic analysis and stochastic control
+- Stability of stochastic dynamical systems
+- Infinite-dimensional dynamical systems and operator semigroups
+- Mathematical theory of artificial intelligence and learning dynamics
+
+## Academic portfolio
+
+- [Research projects](../research/index.qmd): research questions, project summaries, and verified results.
+- [Technical notes](../notes/technical/index.qmd): proof techniques, estimates, and mathematical derivations.
+- [Mathematical notes](../notes/mathematical/index.qmd): organized notes on mathematical foundations and methods.
+- [Working papers](../working-papers/index.qmd): complete manuscripts not yet formally published.
+- [Publications](../publications/index.qmd): formally published or accepted work only.
+- [Curriculum vitae](cv.qmd): education, research experience, and academic activities.
+
+## Existing material
+
+An existing PDF in this repository is preserved: [Open ode.pdf](../ode.pdf).
+
+## Contact
+
+Professional contact details and academic profiles will be added after they are confirmed for public release.
