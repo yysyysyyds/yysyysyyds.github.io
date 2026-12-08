@@ -4,30 +4,8 @@ title: "Research / 研究项目"
 
 # Research / 研究项目
 
-This page provides a high-level overview of research interests and ongoing directions. Details of active or unpublished projects should be added only when they are ready for public disclosure.
+## Stochastic Control and Adaptive Sampling / 随机控制与自适应采样
 
-本页概述研究兴趣与正在探索的方向。正在进行或尚未发表的项目，只有在适合公开时才补充具体内容。
+## Infinite-Dimensional Dynamical Systems / 无穷维动力系统
 
-## Stochastic control and adaptive sampling / 随机控制与自适应采样
-
-**Status / 状态：** Ongoing study / 持续研究中
-
-Study of stability questions and sampling strategies for stochastic dynamical systems. Specific theorems, proof details, and unpublished ideas are intentionally not included here until they have been checked and cleared for public release.
-
-围绕随机动力系统的稳定性问题与采样策略开展学习和研究。具体定理、证明细节及未发表构想暂不公开，待核验并确认适合公开后再补充。
-
-## Infinite-dimensional systems and operator methods / 无穷维系统与算子方法
-
-**Status / 状态：** Study focus / 学习方向
-
-Study of operator semigroups, evolution equations, and stability questions in infinite-dimensional settings.
-
-学习算子半群、演化方程及无穷维系统中的稳定性问题。
-
-## Mathematical theory of AI / AI 的数学理论
-
-**Status / 状态：** Research interest / 研究兴趣
-
-Interest in mathematical foundations of learning and control, including stochastic and dynamical-systems perspectives.
-
-关注学习与控制的数学基础，包括随机分析和动力系统视角。
+## Mathematical Theory of AI / AI 的数学理论
