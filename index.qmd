@@ -2,40 +2,26 @@
 title: "Mathematics Research Portfolio"
 ---
 
-::: {.hero}
 # Mathematics Research Portfolio
 
 **Mathematics · Stochastic Control · Dynamical Systems**
 
-A bilingual academic portfolio documenting research interests, mathematical projects, technical notes, and scholarly work.
+[中文主页](zh/index.qmd) · [English](en/index.qmd)
 
-个人数学学术主页：用于持续整理研究兴趣、数学项目、技术笔记与学术作品。
+## Research Interests
 
-[中文主页 / Chinese homepage](zh/index.qmd){.btn .btn-outline-primary}
-[English homepage](en/index.qmd){.btn .btn-outline-secondary}
-:::
+- Stochastic Analysis and Stochastic Control
+- Dynamical Systems and Stability
+- Infinite-Dimensional Systems and Operator Semigroups
+- Mathematical Theory of AI
 
-## Research interests / 研究兴趣
+## Sections
 
-- Stochastic analysis and stochastic control / 随机分析与随机控制
-- Stability of stochastic dynamical systems / 随机动力系统稳定性
-- Infinite-dimensional dynamical systems and operator semigroups / 无穷维动力系统与算子半群
-- Mathematical theory of AI and learning dynamics / AI 的数学理论与学习动力学
+- [Research](research/index.qmd)
+- [Working Papers](working-papers/index.qmd)
+- [Publications](publications/index.qmd)
+- [Technical Notes](notes/technical/index.qmd)
+- [Mathematical Notes](notes/mathematical/index.qmd)
+- [CV](zh/cv.qmd)
 
-## Academic portfolio / 学术档案
-
-- **[Research / 研究项目](research/index.qmd)** — research questions, project summaries, and verified results / 研究问题、项目简介与经过核验的结果。
-- **[Technical Notes / 技术笔记](notes/technical/index.qmd)** — proof techniques, estimates, and derivations / 证明技巧、估计方法与数学推导。
-- **[Mathematical Notes / 数学专题笔记](notes/mathematical/index.qmd)** — organized notes on mathematical foundations / 数学基础与方法的系统整理。
-- **[Working Papers / 工作论文](working-papers/index.qmd)** — complete manuscripts not yet formally published / 尚未正式发表的完整研究稿件。
-- **[Publications / 发表成果](publications/index.qmd)** — formally published or accepted work only / 仅列正式发表或已接收的成果。
-
-## Existing material / 已有资料
-
-An existing PDF in this repository is preserved here: [ode.pdf](ode.pdf).
-
-本仓库原有的 PDF 文件已保留：[ode.pdf](ode.pdf)。
-
-## Contact / 联系
-
-Professional contact details will be added after they are confirmed for public release. / 联系方式将在确认适合公开后补充。
+[ODE Notes (PDF)](ode.pdf)
